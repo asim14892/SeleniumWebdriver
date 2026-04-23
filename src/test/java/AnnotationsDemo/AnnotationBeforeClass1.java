@@ -8,7 +8,7 @@ import org.testng.annotations.Test;
 public class AnnotationBeforeClass1 {
     @BeforeClass
     public void testLogin(){
-        System.out.println("login successful");
+        System.out.println("login successful second");
     }
 
     @Test(priority = 1)
