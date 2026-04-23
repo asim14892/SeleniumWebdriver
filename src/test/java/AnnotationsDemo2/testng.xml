@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/asima/IdeaProjects/SeleniumWebdriver/src/test/java/AnnotationsDemo2">
+        <classes>
+            <class name="AnnotationsDemo2.AnnotationBeforeTest1">
+                <methods>
+                    <include name="testSearch"/>
+                </methods>
+            </class>
+
+
+        </classes>
+    </test>
+
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/asima/IdeaProjects/SeleniumWebdriver/src/test/java/AnnotationsDemo21">
+        <classes>
+
+            <class name="AnnotationsDemo2.AnnotationBeforeTest2">
+                <methods>
+                    <include name="testAdvSearch"/>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+</suite>
